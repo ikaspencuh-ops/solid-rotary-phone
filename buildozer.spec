@@ -11,10 +11,10 @@ android.api = 33
 android.minapi = 24
 android.ndk = 23c
 android.ndk_api = 24
-android.build_tools_version = 33.0.2
+android.build_tools = 33.0.2
 android.accept_sdk_license = True
 android.skip_update = True
-android.archs = arm64-v8a, armeabi-v7a
+android.archs = arm64-v8a
 
 android.permissions = READ_EXTERNAL_STORAGE,WRITE_EXTERNAL_STORAGE,MANAGE_EXTERNAL_STORAGE,QUERY_ALL_PACKAGES
 
